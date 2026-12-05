@@ -1,8 +1,11 @@
 # Cinema
 
-A movie and TV browser built with React and the TMDB API.
+![Cinema live site](https://github.com/user-attachments/assets/a9564d6e-6f1f-425b-b306-e46d92054d02)
 
 **Live demo:** https://cenima-orcin.vercel.app
+
+A movie and TV browser built with React and the TMDB API.
+
 
 ## What works
 
