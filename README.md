@@ -50,9 +50,12 @@ src/component/
 src/context/Context.jsx   shared search text
 ```
 
+## API key
+
+The TMDB key is not in the code. Locally it is read from `.env` (`REACT_APP_TMDB_API_KEY`, copy `.env.example`), and in production from the Vercel environment variable with the same name.
+
 ## Known issues
 
-- The TMDB API key is written directly in the source files. It is visible to anyone who views the repo. Move it to an environment variable (`REACT_APP_TMDB_KEY`) and replace the key on TMDB.
 - The `Home` component exists but is not used by any route.
 
 ## Data
