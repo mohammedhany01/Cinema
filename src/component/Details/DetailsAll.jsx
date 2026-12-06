@@ -14,7 +14,7 @@ export default function DetailsAll({ id, onClose }) {
 
   async function GetData() {
     
-      let { data } = await axios.get(`https://api.themoviedb.org/3/movie/${id}?api_key=94c22ee1e86e2a9e4fa61b9198859905`);
+      let { data } = await axios.get(`https://api.themoviedb.org/3/movie/${id}?api_key=${process.env.REACT_APP_TMDB_API_KEY}`);
       setData(data);
 
   }
