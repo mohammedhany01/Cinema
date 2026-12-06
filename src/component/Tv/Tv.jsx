@@ -16,7 +16,7 @@ export default function TV() {
 
   async function GetDataTV() {
     try {
-      let { data } = await axios.get(`https://api.themoviedb.org/3/${show}/tv?api_key=94c22ee1e86e2a9e4fa61b9198859905`, {
+      let { data } = await axios.get(`https://api.themoviedb.org/3/${show}/tv?api_key=${process.env.REACT_APP_TMDB_API_KEY}`, {
         params: { query: DataInp }
       });
       setDataTV(data.results);
