@@ -9,21 +9,21 @@ export default function Home() {
 
   async function GetDataMovie(){
 
-  let {data} =  await    axios.get("https://api.themoviedb.org/3/discover/movie?api_key=94c22ee1e86e2a9e4fa61b9198859905")
+  let {data} =  await    axios.get(`https://api.themoviedb.org/3/discover/movie?api_key=${process.env.REACT_APP_TMDB_API_KEY}`)
 
   setDataMovie(data.results)
 
   }
   async function GetPerson(){
 
-  let {data} =  await    axios.get("https://api.themoviedb.org/3/discover/person?api_key=94c22ee1e86e2a9e4fa61b9198859905")
+  let {data} =  await    axios.get(`https://api.themoviedb.org/3/discover/person?api_key=${process.env.REACT_APP_TMDB_API_KEY}`)
 
   setDataPerson(data.results)
 
   }
   async function GetDatatv(){
 
-  let {data} =  await    axios.get("https://api.themoviedb.org/3/discover/tv?api_key=94c22ee1e86e2a9e4fa61b9198859905")
+  let {data} =  await    axios.get(`https://api.themoviedb.org/3/discover/tv?api_key=${process.env.REACT_APP_TMDB_API_KEY}`)
 
   setDataTv(data.results)
 
